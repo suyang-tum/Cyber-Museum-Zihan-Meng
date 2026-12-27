@@ -18,11 +18,11 @@ navycplxone@163.com
 
 西门子医疗 2025.2入职
 service lifecycle management engineer
-(./图片/image55.jpeg)
-(./图片/image55.jpeg)
-(./图片/image55.jpeg)
-(./图片/image55.jpeg)
-(./图片/image55.jpeg)
+(./图片/i1753612314023.jpg)
+(./图片/xwphoto.jpg)
+(./图片/毕业证.jpeg)
+(./图片/微信.png)
+(./图片/学生卡.jpeg)
 
 
 
